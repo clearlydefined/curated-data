@@ -1,0 +1,17 @@
+coordinates:
+  name: titan-statutory-mcp-gate
+  provider: pypi
+  type: pypi
+revisions:
+  1.0.1:
+    described:
+      releaseDate: '2026-11-27'
+      sourceLocation:
+        name: titan-statutory-mcp-gate
+        namespace: titan-capital-forensics
+        provider: github
+        revision: b7620642360d9c2f7743dd33b00fdddf58928d81
+        type: git
+        url: 'https://github.com/titan-capital-forensics/titan-statutory-mcp-gate/commit/b7620642360d9c2f7743dd33b00fdddf58928d81'
+    licensed:
+      declared: Apache-2.0
