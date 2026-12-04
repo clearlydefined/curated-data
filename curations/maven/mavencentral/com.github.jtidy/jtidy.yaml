@@ -1,0 +1,9 @@
+coordinates:
+  name: jtidy
+  namespace: com.github.jtidy
+  provider: mavencentral
+  type: maven
+revisions:
+  1.0.5:
+    licensed:
+      declared: HTMLTIDY
