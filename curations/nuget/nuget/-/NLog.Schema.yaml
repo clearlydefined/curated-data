@@ -153,18 +153,3 @@ revisions:
   4.7.15:
     licensed:
       declared: BSD-3-Clause
-  5.0.4:
-    licensed:
-      declared: BSD-3-Clause
-  5.2.0:
-    licensed:
-      declared: BSD-3-Clause
-  5.2.2:
-    licensed:
-      declared: BSD-3-Clause
-  5.2.8:
-    licensed:
-      declared: BSD-3-Clause
-  5.5.2:
-    licensed:
-      declared: BSD-3-Clause
