@@ -7,3 +7,6 @@ revisions:
   00d23d10dc48c6bb9d57ba96d4a748d85d77d0c7:
     licensed:
       declared: Apache-2.0 WITH LLVM-exception
+  17a687b23d22332fce6ba0aade180a30d06cfa62:
+    licensed:
+      declared: Apache-2.0 WITH LLVM-exception
