@@ -79,6 +79,9 @@ revisions:
   v0.0.0-20221019170559-20944726eadf:
     licensed:
       declared: BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang
+  v0.0.0-20221106115401-f9659909a136:
+    licensed:
+      declared: BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang
   v0.0.0-20221205204356-47842c84f3db:
     licensed:
       declared: BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang
