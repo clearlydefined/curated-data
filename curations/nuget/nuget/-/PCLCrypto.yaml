@@ -3,6 +3,9 @@ coordinates:
   provider: nuget
   type: nuget
 revisions:
+  0.5.0.14108:
+    licensed:
+      declared: MS-PL
   1.0.86:
     licensed:
       declared: MS-PL
