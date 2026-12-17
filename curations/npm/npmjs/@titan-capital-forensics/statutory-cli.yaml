@@ -1,0 +1,18 @@
+coordinates:
+  name: statutory-cli
+  namespace: '@titan-capital-forensics'
+  provider: npmjs
+  type: npm
+revisions:
+  0.2.1:
+    described:
+      releaseDate: '2026-11-27'
+      sourceLocation:
+        name: titan-statutory-cli
+        namespace: titan-capital-forensics
+        provider: github
+        revision: d502ceb8a0852c65330c2523aacc26a391ff973f
+        type: git
+        url: 'https://github.com/titan-capital-forensics/titan-statutory-cli/commit/d502ceb8a0852c65330c2523aacc26a391ff973f'
+    licensed:
+      declared: MIT
