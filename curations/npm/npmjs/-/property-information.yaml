@@ -1,0 +1,11 @@
+coordinates:
+  name: property-information
+  provider: npmjs
+  type: npm
+revisions:
+  7.2.0:
+    files:
+      - license: MIT
+        path: package/readme.md
+    licensed:
+      declared: MIT
